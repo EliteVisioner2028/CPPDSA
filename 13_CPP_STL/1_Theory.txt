@@ -1,0 +1,10 @@
+Definition
+
+- STL (Standard Template Library) is a powerful library in C++ that provides a collection of template-based classes and functions to perform common programming tasks efficiently.
+
+- It helps in:
+
+-Reducing coding effort
+-Improving code reusability
+-Increasing execution efficiency
+-Simplifying and accelerating C++ development

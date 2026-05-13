@@ -1,0 +1,33 @@
+Storing Negative Numbers:
+
+Two's Complement Representation:
+
+A fixed number of bits (e.g., 8, 16, 32) is allocated to represent numbers.
+The most significant bit (MSB) acts as the sign bit:
+0 for positive numbers.
+1 for negative numbers.
+To store a negative number, the two's complement of its absolute value is calculated:
+Write the binary of the positive number.
+Invert all bits (one's complement).
+Add 1 to the least significant bit (LSB).
+Example: Storing -5 in an 8-bit system:
+
+Binary of 5 (positive): 00000101.
+One's complement: 11111010.
+Add 1: 11111011 → -5 in two's complement.
+
+
+Accessing Negative Numbers:
+Interpreted by Hardware:
+
+When the system reads a binary value, the MSB determines if the number is negative.
+If the MSB is 1, the system knows it's a negative number in two's complement.
+Convert Back to Decimal:
+
+Take the two's complement again to find the original absolute value.
+Prepend a - sign to represent it as negative.
+Example: Reading 11111011 (two's complement for -5):
+
+One's complement: 00000100.
+Add 1: 00000101 → Decimal 5.
+Attach the negative sign → -5.
